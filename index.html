@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HeyBaulun | Fiestas, Decoraciones y Globos</title>
+  <meta name="description" content="Decoraciones con globos, fiestas temáticas, baby showers, cumpleaños y eventos especiales. Cotiza tu decoración con HeyBaulun." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --gold:#c5a46d;
+      --gold-dark:#9f7b3f;
+      --plum:#5b3d58;
+      --plum-dark:#472f46;
+      --wine:#7f5a6d;
+      --dark:#22181c;
+      --muted:#6d625e;
+      --ivory:#fffaf5;
+      --soft:#f6ede4;
+      --rose:#ecdccf;
+      --line:#e8d8c3;
+      --white:#ffffff;
+      --shadow: 0 24px 70px rgba(159,123,63,.16);
+      --radius: 28px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(197,164,109,.10), transparent 30%),
+        radial-gradient(circle at top right, rgba(91,61,88,.08), transparent 28%),
+        var(--ivory);
+      color:var(--dark);
+      overflow-x:hidden;
+    }
+
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(1180px,92%);margin:auto}
+    .btn{
+      border:none;
+      cursor:pointer;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:.55rem;
+      padding:15px 24px;
+      border-radius:999px;
+      font-weight:900;
+      transition:.25s ease;
+      font-size:15px;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      box-shadow:0 18px 38px rgba(91,61,88,.22);
+    }
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 24px 52px rgba(91,61,88,.28)}
+    .btn-dark{background:var(--dark);color:white}
+    .btn-dark:hover{background:var(--plum);transform:translateY(-3px)}
+    .btn-light{background:white;color:var(--plum);border:1px solid var(--line)}
+    .btn-light:hover{background:var(--soft);transform:translateY(-3px)}
+
+    .nav-wrap{
+      position:sticky;
+      top:14px;
+      z-index:99;
+      padding-top:14px;
+    }
+    nav{
+      width:min(1180px,92%);
+      margin:auto;
+      background:rgba(255,255,255,.84);
+      border:1px solid rgba(255,255,255,.9);
+      backdrop-filter:blur(18px);
+      border-radius:999px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:12px 16px;
+      box-shadow:0 12px 35px rgba(159,123,63,.10);
+    }
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{
+      width:42px;height:42px;border-radius:50%;
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      display:grid;place-items:center;color:white;font-weight:900;
+      box-shadow:0 10px 22px rgba(91,61,88,.20);
+    }
+    .brand strong{display:block;font-size:18px;letter-spacing:-.04em}
+    .brand span{display:block;font-size:11px;color:var(--gold-dark);font-weight:800}
+    .nav-links{display:flex;gap:25px;font-size:14px;font-weight:900;color:#554b47}
+    .nav-links a:hover{color:var(--plum)}
+
+    .hero{
+      position:relative;
+      padding:88px 0 70px;
+    }
+    .blob{
+      position:absolute;
+      border-radius:999px;
+      filter:blur(70px);
+      opacity:.55;
+      z-index:-1;
+    }
+    .blob.one{width:470px;height:470px;background:#ead9c2;left:-120px;top:-90px}
+    .blob.two{width:430px;height:430px;background:#d9c4d8;right:-120px;top:80px}
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:55px;
+      align-items:center;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      background:white;border:1px solid var(--line);
+      color:var(--gold-dark);
+      padding:10px 15px;
+      border-radius:999px;
+      font-size:13px;
+      font-weight:900;
+      margin-bottom:24px;
+      box-shadow:0 8px 22px rgba(159,123,63,.08);
+    }
+    h1{
+      font-size:clamp(43px,7vw,78px);
+      line-height:.94;
+      letter-spacing:-.07em;
+      font-weight:950;
+      max-width:820px;
+    }
+    .hero p{
+      margin-top:24px;
+      max-width:650px;
+      color:var(--muted);
+      font-size:19px;
+      line-height:1.8;
+      font-weight:500;
+    }
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .stats{
+      margin-top:34px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:14px;
+      max-width:650px;
+    }
+    .stat{
+      background:rgba(255,255,255,.84);
+      border:1px solid rgba(255,255,255,.9);
+      border-radius:24px;
+      padding:19px;
+      box-shadow:0 10px 25px rgba(159,123,63,.08);
+    }
+    .stat b{font-size:30px;color:var(--plum);display:block}
+    .stat span{font-size:13px;color:var(--muted);font-weight:800}
+
+    .hero-card{
+      position:relative;
+      border-radius:42px;
+      background:rgba(255,255,255,.76);
+      border:1px solid rgba(255,255,255,.9);
+      padding:15px;
+      box-shadow:var(--shadow);
+    }
+    .visual{
+      min-height:570px;
+      border-radius:34px;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(197,164,109,.28) 0 70px, transparent 72px),
+        radial-gradient(circle at 75% 36%, rgba(91,61,88,.22) 0 88px, transparent 90px),
+        radial-gradient(circle at 42% 58%, rgba(236,220,207,.80) 0 68px, transparent 70px),
+        linear-gradient(135deg,#efe1d1,#efe8df,#e9d5e7);
+      position:relative;
+      overflow:hidden;
+      display:flex;
+      align-items:flex-end;
+      padding:28px;
+    }
+    .tag{
+      position:absolute;
+      top:28px;
+      left:28px;
+      background:rgba(255,255,255,.80);
+      border-radius:999px;
+      padding:10px 15px;
+      color:var(--plum);
+      font-weight:950;
+      box-shadow:0 8px 18px rgba(0,0,0,.06);
+    }
+    .balloon{
+      position:absolute;
+      right:36px;
+      top:75px;
+      width:96px;height:120px;
+      border-radius:50% 50% 48% 48%;
+      background:linear-gradient(135deg,var(--gold),#dec399);
+      box-shadow:inset -10px -18px 25px rgba(0,0,0,.08);
+    }
+    .balloon:after{
+      content:"";
+      position:absolute;
+      bottom:-45px;
+      left:48%;
+      width:2px;height:50px;
+      background:rgba(34,24,28,.35);
+    }
+    .glass{
+      position:relative;
+      background:rgba(255,255,255,.84);
+      backdrop-filter:blur(10px);
+      border-radius:26px;
+      padding:27px;
+      box-shadow:0 25px 50px rgba(34,24,28,.10);
+    }
+    .glass small{
+      color:var(--gold-dark);
+      text-transform:uppercase;
+      letter-spacing:.18em;
+      font-weight:950;
+    }
+    .glass h2{
+      margin-top:10px;
+      font-size:31px;
+      letter-spacing:-.05em;
+      line-height:1.05;
+    }
+    .glass p{
+      margin-top:14px;
+      color:var(--muted);
+      line-height:1.7;
+      font-weight:600;
+    }
+
+    .bar{
+      background:linear-gradient(135deg,var(--dark),var(--plum-dark));
+      color:white;
+      padding:17px 0;
+    }
+    .bar .container{
+      display:flex;
+      justify-content:center;
+      gap:28px;
+      flex-wrap:wrap;
+      font-size:14px;
+      color:#f8ede5;
+      font-weight:900;
+    }
+
+    section{padding:86px 0}
+    .section-head{text-align:center;max-width:780px;margin:0 auto 44px}
+    .section-head .mini{
+      color:var(--gold-dark);
+      text-transform:uppercase;
+      letter-spacing:.24em;
+      font-size:13px;
+      font-weight:950;
+    }
+    .section-head h2{
+      margin-top:12px;
+      font-size:clamp(36px,5vw,58px);
+      line-height:1;
+      letter-spacing:-.06em;
+      font-weight:950;
+    }
+    .section-head p{
+      margin-top:18px;
+      color:var(--muted);
+      font-size:18px;
+      line-height:1.8;
+      font-weight:500;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+    }
+    .card{
+      background:white;
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:0 12px 30px rgba(159,123,63,.07);
+      transition:.25s ease;
+    }
+    .card:hover{transform:translateY(-8px);box-shadow:0 22px 55px rgba(91,61,88,.12)}
+    .icon{
+      width:58px;height:58px;border-radius:20px;
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      display:grid;place-items:center;
+      font-size:26px;
+      margin-bottom:20px;
+      box-shadow:0 14px 24px rgba(91,61,88,.18);
+    }
+    .card h3{font-size:20px;letter-spacing:-.03em;margin-bottom:12px}
+    .card p{color:var(--muted);line-height:1.75;font-weight:500}
+
+    .event-box{
+      background:white;
+      border-radius:42px;
+      padding:38px;
+      box-shadow:var(--shadow);
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:35px;
+      align-items:center;
+    }
+    .event-box h2{
+      font-size:clamp(34px,4vw,50px);
+      line-height:1;
+      letter-spacing:-.06em;
+      margin-top:12px;
+    }
+    .event-box p{margin-top:18px;color:var(--muted);line-height:1.8;font-weight:500}
+    .chips{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+    }
+    .chip{
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:16px;
+      text-align:center;
+      background:var(--soft);
+      font-weight:950;
+      cursor:pointer;
+      transition:.2s;
+      color:#4e4541;
+    }
+    .chip.active,.chip:hover{
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      border-color:transparent;
+      transform:translateY(-3px);
+    }
+
+    .packages-section{background:white}
+    .packages{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+    .package{
+      position:relative;
+      border-radius:34px;
+      padding:32px;
+      border:1px solid var(--line);
+      background:white;
+      box-shadow:0 14px 34px rgba(159,123,63,.07);
+      transition:.25s;
+    }
+    .package:hover{transform:translateY(-8px);box-shadow:0 24px 55px rgba(91,61,88,.13)}
+    .package.featured{
+      background:linear-gradient(180deg,#fbf6ef,#fff);
+      border-color:#d4bc96;
+      box-shadow:0 30px 70px rgba(159,123,63,.18);
+    }
+    .badge{
+      display:inline-flex;
+      background:#f6ede4;
+      color:var(--gold-dark);
+      border-radius:999px;
+      padding:7px 12px;
+      font-size:11px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-weight:950;
+      margin-bottom:18px;
+    }
+    .popular{
+      position:absolute;right:22px;top:22px;
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      border-radius:999px;
+      padding:8px 13px;
+      font-size:12px;
+      font-weight:950;
+    }
+    .package h3{font-size:30px;letter-spacing:-.05em}
+    .price{font-size:29px;color:var(--plum);font-weight:950;margin:12px 0}
+    .package p{color:var(--muted);line-height:1.75;font-weight:500;min-height:75px}
+    .features{list-style:none;margin:24px 0;display:grid;gap:12px}
+    .features li{font-weight:800;color:#3f3835}
+    .features li:before{content:"✓";color:var(--gold-dark);font-weight:950;margin-right:10px}
+
+
+
+    .quote-builder{
+      margin-top:18px;
+      border-top:1px solid rgba(255,255,255,.22);
+      padding-top:22px;
+    }
+    .quote-builder h3{
+      font-size:24px;
+      letter-spacing:-.04em;
+      margin-bottom:12px;
+    }
+    .quote-options{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+      margin-top:14px;
+    }
+    .quote-option{
+      border:1px solid var(--line);
+      background:var(--soft);
+      border-radius:16px;
+      padding:13px;
+      font-weight:900;
+      color:#3f3835;
+      cursor:pointer;
+      transition:.2s;
+      text-align:left;
+    }
+    .quote-option.active,
+    .quote-option:hover{
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      border-color:transparent;
+      transform:translateY(-2px);
+    }
+    .summary-box{
+      border:1px solid var(--line);
+      background:#fffaf5;
+      border-radius:22px;
+      padding:18px;
+      margin-top:8px;
+      color:#3f3835;
+      font-weight:800;
+      line-height:1.75;
+    }
+    .summary-box small{
+      display:block;
+      margin-top:10px;
+      color:var(--muted);
+      font-weight:700;
+      line-height:1.55;
+    }
+
+
+    .real-gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+    .real-gallery img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      border-radius:28px;
+      border:1px solid var(--line);
+      box-shadow:0 18px 40px rgba(159,123,63,.12);
+      transition:.25s ease;
+      min-height:320px;
+      background:#fff;
+    }
+    .real-gallery img:hover{
+      transform:translateY(-6px) scale(1.01);
+      box-shadow:0 24px 60px rgba(91,61,88,.18);
+    }
+
+    .instagram-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+      align-items:start;
+    }
+    .instagram-card{
+      background:white;
+      border:1px solid var(--line);
+      border-radius:30px;
+      padding:14px;
+      box-shadow:0 14px 34px rgba(159,123,63,.08);
+      overflow:hidden;
+    }
+    .instagram-card .instagram-media{
+      min-width:100% !important;
+      width:100% !important;
+      margin:0 !important;
+      border-radius:22px !important;
+    }
+    .instagram-fallback{
+      display:block;
+      margin-top:12px;
+      text-align:center;
+      font-weight:900;
+      color:var(--plum);
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .photo{
+      min-height:230px;
+      border-radius:30px;
+      background:
+        linear-gradient(135deg,rgba(255,255,255,.38),rgba(255,255,255,.70)),
+        radial-gradient(circle at 25% 28%, #ead9c2 0 54px, transparent 56px),
+        radial-gradient(circle at 75% 42%, #ddcfe0 0 70px, transparent 72px),
+        linear-gradient(135deg,#f0e2d4,#f5eee5);
+      display:grid;
+      place-items:center;
+      text-align:center;
+      padding:24px;
+      border:1px solid white;
+      box-shadow:0 12px 30px rgba(159,123,63,.08);
+      transition:.25s;
+    }
+    .photo:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 22px 50px rgba(91,61,88,.15)}
+    .photo.tall{grid-row:span 2;min-height:476px}
+    .photo b{display:block;font-size:18px;margin-bottom:7px}
+    .photo span{color:var(--muted);font-weight:800;font-size:14px}
+
+    .process{
+      background:linear-gradient(135deg,var(--dark),var(--plum-dark));
+      color:white;
+    }
+    .process-grid{
+      display:grid;
+      grid-template-columns:.8fr 1.2fr;
+      gap:44px;
+      align-items:start;
+    }
+    .process h2{
+      font-size:clamp(38px,5vw,60px);
+      line-height:1;
+      letter-spacing:-.06em;
+      margin:13px 0 18px;
+    }
+    .process p{color:#f8ede5;line-height:1.8;font-size:17px}
+    .steps{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:16px;
+    }
+    .step{
+      background:rgba(255,255,255,.09);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:30px;
+      padding:28px;
+    }
+    .step b{font-size:39px;color:#e2c79d}
+    .step h3{font-size:24px;margin:17px 0 10px}
+
+    .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .stars{color:var(--gold-dark);font-size:20px;margin-bottom:15px}
+    .quote{font-size:16px;color:var(--muted);line-height:1.85;font-weight:500}
+
+    .contact-box{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      border-radius:42px;
+      overflow:hidden;
+      background:white;
+      box-shadow:var(--shadow);
+    }
+    .contact-info{
+      background:linear-gradient(135deg,var(--gold),var(--plum));
+      color:white;
+      padding:46px;
+    }
+    .contact-info h2{
+      margin-top:12px;
+      font-size:clamp(38px,5vw,58px);
+      line-height:1;
+      letter-spacing:-.06em;
+    }
+    .contact-info p{margin-top:20px;line-height:1.8;color:#fff7f1;font-size:17px}
+    .contact-lines{margin-top:30px;display:grid;gap:16px;font-weight:900;color:#fff7f1}
+
+    form{padding:42px;display:grid;gap:17px}
+    label span{display:block;font-size:13px;font-weight:950;color:#3d3430;margin-bottom:8px}
+    input,select{
+      width:100%;
+      border:1px solid var(--line);
+      background:var(--soft);
+      border-radius:18px;
+      padding:16px;
+      font:inherit;
+      font-weight:800;
+      outline:none;
+      color:#3f3835;
+    }
+    input:focus,select:focus{border-color:var(--gold-dark)}
+
+    footer{
+      padding:28px 0;
+      background:white;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size:14px;
+      font-weight:800;
+    }
+    footer .container{
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    @media(max-width:980px){
+      .hero-grid,.event-box,.process-grid,.contact-box{grid-template-columns:1fr}
+      .services,.packages,.testimonials{grid-template-columns:repeat(2,1fr)}
+      .gallery,.instagram-grid,.real-gallery{grid-template-columns:repeat(2,1fr)}
+      .nav-links{display:none}
+      .visual{min-height:480px}
+    }
+    @media(max-width:640px){
+      nav{border-radius:28px}
+      nav .btn{display:none}
+      .hero{padding-top:55px}
+      .hero-actions,.stats{grid-template-columns:1fr}
+      .services,.packages,.testimonials,.gallery,.instagram-grid,.real-gallery,.steps,.chips,.quote-options{grid-template-columns:1fr}
+      .photo.tall{min-height:230px}
+      .event-box,.contact-info,form{padding:26px}
+      section{padding:62px 0}
+      .bar .container{gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-wrap">
+    <nav>
+      <a class="brand" href="#inicio">
+        <div class="logo">✦</div>
+        <div>
+          <strong>HeyBaulun</strong>
+          <span>Fiestas · Decoraciones · Globos</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#galeria">Galería</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <button class="btn btn-dark" onclick="sendWhatsApp()">Cotizar ahora</button>
+    </nav>
+  </div>
+
+  <header id="inicio" class="hero">
+    <div class="blob one"></div>
+    <div class="blob two"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Decoraciones premium para eventos especiales</div>
+        <h1>Tu fiesta merece un look más fino, elegante y memorable.</h1>
+        <p>
+          En HeyBaulun transformamos cumpleaños, baby showers, revelaciones, bautizos y sorpresas en escenarios llenos de glamour, detalles y sofisticación.
+          Creamos decoraciones personalizadas con una estética elegante, moderna y cuidada para cada ocasión.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="sendWhatsApp()">Quiero cotizar mi evento</button>
+          <a class="btn btn-light" href="https://instagram.com/heybalun" target="_blank">Ver Instagram</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>Premium</b><span>Imagen más premium</span></div>
+          <div class="stat"><b>24/7</b><span>Cotización por WhatsApp</span></div>
+          <div class="stat"><b>RD</b><span>Servicio local</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="visual">
+          <div class="tag">HeyBaulun Premium</div>
+          <div class="balloon"></div>
+          <div class="glass">
+            <small>Decoración personalizada</small>
+            <h2>Una presencia visual más elegante con colores que se sienten exclusivos.</h2>
+            <p>Decoraciones pensadas para crear un ambiente elegante, memorable y perfecto para fotografías.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="bar">
+    <div class="container">
+      <span>Imagen elegante</span>
+      <span>Reserva con anticipación</span>
+      <span>Estilo premium</span>
+      <span>Servicio personalizado</span>
+    </div>
+  </div>
+
+  <section id="servicios">
+    <div class="container">
+      <div class="section-head">
+        <div class="mini">Servicios</div>
+        <h2>Todo lo que necesitas para una fiesta con estilo</h2>
+        <p>Creamos decoraciones visualmente cuidadas, elegantes y listas para convertir cada celebración en un momento memorable.</p>
+      </div>
+      <div class="services">
+        <div class="card">
+          <div class="icon">GB</div>
+          <h3>Decoraciones con globos</h3>
+          <p>Arcos orgánicos, columnas, garlands y bouquets con una imagen más sofisticada y refinada.</p>
+        </div>
+        <div class="card">
+          <div class="icon">FT</div>
+          <h3>Fiestas temáticas</h3>
+          <p>Cumpleaños, baby showers, bautizos, revelaciones y celebraciones especiales con presencia premium.</p>
+        </div>
+        <div class="card">
+          <div class="icon">FP</div>
+          <h3>Fondos para fotos</h3>
+          <p>Backdrops, letreros y rincones especiales para que las fotos se vean más lujosas y delicadas.</p>
+        </div>
+        <div class="card">
+          <div class="icon">DP</div>
+          <h3>Detalles personalizados</h3>
+          <p>Nombres, colores, personajes, flores y detalles que elevan la decoración a otro nivel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container event-box">
+      <div>
+        <div class="section-head" style="text-align:left;margin:0">
+          <div class="mini">Elige tu evento</div>
+          <h2>Diseñamos según tu ocasión</h2>
+          <p>Cada ocasión merece una estética especial. Cada detalle se adapta al tipo de evento, los colores, el espacio y el estilo que deseas transmitir.</p>
+        </div>
+      </div>
+      <div class="chips">
+        <button class="chip active" onclick="selectEvent(this,'Cumpleaños')">Cumpleaños</button>
+        <button class="chip" onclick="selectEvent(this,'Baby shower')">Baby shower</button>
+        <button class="chip" onclick="selectEvent(this,'Revelación')">Revelación</button>
+        <button class="chip" onclick="selectEvent(this,'Bautizo')">Bautizo</button>
+        <button class="chip" onclick="selectEvent(this,'Sorpresa')"> Sorpresa</button>
+        <button class="chip" onclick="selectEvent(this,'Evento premium')">Premium</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="paquetes" class="packages-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="mini">Paquetes</div>
+        <h2>Opciones listas para cotizar</h2>
+        <p>Elige una opción base y solicita una cotización personalizada según el tamaño, la ubicación, la fecha y los detalles del evento.</p>
+      </div>
+      <div class="packages">
+        <div class="package" onclick="selectPackage('Mini Cute')">
+          <span class="badge">Para algo sencillo</span>
+          <h3>Mini Cute</h3>
+          <div class="price">Cotización personalizada</div>
+          <p>Una opción bonita para decorar un espacio pequeño sin perder elegancia.</p>
+          <ul class="features">
+            <li>Arreglo de globos</li>
+            <li>Paleta de colores</li>
+            <li>Detalle personalizado</li>
+            <li>Montaje rápido</li>
+          </ul>
+          <button class="btn btn-dark" onclick="selectPackage('Mini Cute'); sendWhatsApp(); event.stopPropagation()">Elegir este paquete</button>
+        </div>
+
+        <div class="package featured" onclick="selectPackage('Fiesta completa')">
+          <span class="popular">Más elegido</span>
+          <span class="badge">Más vendido</span>
+          <h3>Fiesta completa</h3>
+          <div class="price">Cotización personalizada</div>
+          <p>Perfecto para cumpleaños, baby showers y celebraciones familiares con una imagen más premium.</p>
+          <ul class="features">
+            <li>Backdrop decorado</li>
+            <li>Globos orgánicos</li>
+            <li>Mesa temática</li>
+            <li>Nombre o edad</li>
+            <li>Asesoría de colores</li>
+          </ul>
+          <button class="btn btn-primary" onclick="selectPackage('Fiesta completa'); sendWhatsApp(); event.stopPropagation()">Elegir este paquete</button>
+        </div>
+
+        <div class="package" onclick="selectPackage('Premium Moment')">
+          <span class="badge">Nivel premium</span>
+          <h3>Premium Moment</h3>
+          <div class="price">Cotización personalizada</div>
+          <p>Para eventos que necesitan una decoración más lujosa, elegante, grande y memorable.</p>
+          <ul class="features">
+            <li>Diseño exclusivo</li>
+            <li>Decoración premium</li>
+            <li>Detalles especiales</li>
+            <li>Espacio para fotos</li>
+            <li>Cotización personalizada</li>
+          </ul>
+          <button class="btn btn-dark" onclick="selectPackage('Premium Moment'); sendWhatsApp(); event.stopPropagation()">Elegir este paquete</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="galeria">
+    <div class="container">
+      <div class="section-head">
+        <div class="mini">Galería</div>
+        <h2>Decoraciones reales de HeyBaulun</h2>
+        <p>Algunas decoraciones y montajes realizados por la marca para cumpleaños y eventos personalizados.</p>
+      </div>
+
+      <div class="real-gallery">
+        <img src="decoracion_avion.jpeg" alt="Decoración temática de avión y carreras">
+        <img src="decoracion_safari.jpeg" alt="Decoración safari personalizada">
+        <img src="decoracion_avion2.jpeg" alt="Decoración con globos personalizada">
+      </div>
+
+      <div style="height:28px"></div>
+
+      <div class="instagram-grid">
+        <div class="instagram-card">
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C8qDXMxOlOs/" data-instgrm-version="14"></blockquote>
+          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+        </div>
+
+        <div class="instagram-card">
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DKLNPLvsFgl/" data-instgrm-version="14"></blockquote>
+          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+        </div>
+
+        <div class="instagram-card">
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DCcCl3MOOsM/" data-instgrm-version="14"></blockquote>
+          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="proceso" class="process">
+    <div class="container process-grid">
+      <div>
+        <div class="mini" style="color:#e2c79d;font-weight:950;letter-spacing:.24em;text-transform:uppercase">Proceso</div>
+        <h2>Reservar es fácil</h2>
+        <p>Queremos que organizar tu decoración sea simple, rápido y emocionante desde el primer mensaje.</p>
+        <button class="btn btn-light" style="margin-top:26px" onclick="sendWhatsApp()">Empezar cotización</button>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3>Cuéntanos tu idea</h3><p>Nos dices fecha, tipo de evento, colores, tema y ubicación.</p></div>
+        <div class="step"><b>02</b><h3>Creamos la propuesta</h3><p>Te recomendamos el paquete ideal y ajustamos el diseño a tu presupuesto.</p></div>
+        <div class="step"><b>03</b><h3>Reservas tu fecha</h3><p>Confirmas disponibilidad y se separa el día de tu celebración.</p></div>
+        <div class="step"><b>04</b><h3>Disfrutas tu evento</h3><p>Montamos la decoración para que solo tengas que celebrar y tomar fotos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="mini">Opiniones</div>
+        <h2>Lo que queremos que sienta cada cliente</h2>
+      </div>
+      <div class="testimonials">
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">“La decoración quedó más hermosa de lo que imaginé. Todo se veía delicado, limpio y perfecto para las fotos.”</p>
+          <h3 style="margin-top:20px">Cliente feliz</h3>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">“Me ayudaron con los colores, el diseño y la idea completa. Fue súper fácil reservar y el resultado quedó precioso.”</p>
+          <h3 style="margin-top:20px">Mamá de cumpleañera</h3>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">“Excelente servicio, buena comunicación y una decoración que se veía profesional desde que entrabas al lugar.”</p>
+          <h3 style="margin-top:20px">Evento familiar</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container contact-box">
+      <div class="contact-info">
+        <div class="mini" style="color:#fff;font-weight:950;letter-spacing:.24em;text-transform:uppercase">Cotización virtual</div>
+        <h2>Crea tu paquete personalizado</h2>
+        <p>Selecciona el tipo de evento, estilo, elementos y detalles principales. El sistema prepara un mensaje claro para enviarlo por WhatsApp y recibir una cotización final.</p>
+        <div class="contact-lines">
+          <span>Servicio de decoración para eventos</span>
+          <span>Instagram: @heybalun</span>
+          <span>Cotizaciones y reservas por WhatsApp</span>
+        </div>
+      </div>
+
+      <form onsubmit="event.preventDefault(); sendWhatsApp();">
+        <label>
+          <span>Tipo de evento</span>
+          <select id="eventType" onchange="updateQuoteSummary()">
+            <option>Cumpleaños</option>
+            <option>Baby shower</option>
+            <option>Revelación</option>
+            <option>Bautizo</option>
+            <option>Sorpresa</option>
+            <option>Evento corporativo</option>
+            <option>Otro evento</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Estilo deseado</span>
+          <select id="styleType" onchange="updateQuoteSummary()">
+            <option>Elegante</option>
+            <option>Minimalista</option>
+            <option>Colorido</option>
+            <option>Infantil</option>
+            <option>Romántico</option>
+            <option>Premium</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Tamaño aproximado</span>
+          <select id="sizeType" onchange="updateQuoteSummary()">
+            <option>Pequeño</option>
+            <option>Mediano</option>
+            <option>Grande</option>
+            <option>No estoy seguro</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Fecha del evento</span>
+          <input id="date" type="date" oninput="updateQuoteSummary()">
+        </label>
+
+        <label>
+          <span>Ubicación</span>
+          <input id="location" placeholder="Ej: Santiago, Santo Domingo..." oninput="updateQuoteSummary()">
+        </label>
+
+        <label>
+          <span>Colores o tema</span>
+          <input id="colors" placeholder="Ej: champagne, dorado, beige, rose gold..." oninput="updateQuoteSummary()">
+        </label>
+
+        <div>
+          <span style="display:block;font-size:13px;font-weight:950;color:#3d3430;margin-bottom:8px">Elementos que deseas incluir</span>
+          <div class="quote-options">
+            <button type="button" class="quote-option active" data-addon="Arco de globos" onclick="toggleAddon(this)">Arco de globos</button>
+            <button type="button" class="quote-option" data-addon="Backdrop" onclick="toggleAddon(this)">Backdrop</button>
+            <button type="button" class="quote-option" data-addon="Mesa decorada" onclick="toggleAddon(this)">Mesa decorada</button>
+            <button type="button" class="quote-option" data-addon="Nombre o edad" onclick="toggleAddon(this)">Nombre o edad</button>
+            <button type="button" class="quote-option" data-addon="Flores decorativas" onclick="toggleAddon(this)">Flores decorativas</button>
+            <button type="button" class="quote-option" data-addon="Detalles personalizados" onclick="toggleAddon(this)">Detalles personalizados</button>
+          </div>
+        </div>
+
+        <div class="summary-box" id="quoteSummary">
+          Paquete personalizado: Cumpleaños, estilo elegante, tamaño pequeño, con arco de globos.
+          <small>Este cotizador organiza la solicitud. El precio final se confirma por WhatsApp según disponibilidad, tamaño, ubicación y detalles.</small>
+        </div>
+
+        <button class="btn btn-dark" type="submit">Enviar cotización por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 HeyBaulun. Fiestas, decoraciones y globos.</span>
+      <span><a href="https://instagram.com/heybalun" target="_blank">Instagram</a> · <button style="background:none;border:0;color:inherit;font:inherit;font-weight:900;cursor:pointer" onclick="sendWhatsApp()">WhatsApp</button></span>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "18090000000"; // Cambiar por el WhatsApp real de la empresa.
+    let chosenEvent = "Cumpleaños";
+    let chosenPackage = "Paquete personalizado";
+
+    function selectEvent(button, value){
+      chosenEvent = value;
+      document.querySelectorAll(".chip").forEach(chip => chip.classList.remove("active"));
+      button.classList.add("active");
+      const eventSelect = document.getElementById("eventType");
+      if(eventSelect) eventSelect.value = value;
+      updateQuoteSummary();
+    }
+
+    function selectPackage(value){
+      chosenPackage = value;
+      updateQuoteSummary();
+    }
+
+    function selectedAddons(){
+      return Array.from(document.querySelectorAll(".quote-option.active"))
+        .map(button => button.dataset.addon);
+    }
+
+    function toggleAddon(button){
+      button.classList.toggle("active");
+      updateQuoteSummary();
+    }
+
+    function updateQuoteSummary(){
+      const eventType = document.getElementById("eventType")?.value || chosenEvent;
+      const styleType = document.getElementById("styleType")?.value || "Elegante";
+      const sizeType = document.getElementById("sizeType")?.value || "Pequeño";
+      const date = document.getElementById("date")?.value || "fecha por confirmar";
+      const location = document.getElementById("location")?.value || "ubicación por confirmar";
+      const colors = document.getElementById("colors")?.value || "colores por definir";
+      const addons = selectedAddons();
+      const addonText = addons.length ? addons.join(", ") : "elementos por definir";
+
+      const summary = document.getElementById("quoteSummary");
+      if(summary){
+        summary.innerHTML =
+          `Paquete personalizado: ${eventType}, estilo ${styleType.toLowerCase()}, tamaño ${sizeType.toLowerCase()}, con ${addonText}.<br>` +
+          `Fecha: ${date}. Ubicación: ${location}. Colores/tema: ${colors}.` +
+          `<small>Este cotizador organiza la solicitud. El precio final se confirma por WhatsApp según disponibilidad, tamaño, ubicación y detalles.</small>`;
+      }
+    }
+
+    function sendWhatsApp(){
+      const eventType = document.getElementById("eventType")?.value || chosenEvent;
+      const styleType = document.getElementById("styleType")?.value || "Elegante";
+      const sizeType = document.getElementById("sizeType")?.value || "Pequeño";
+      const date = document.getElementById("date")?.value || "Por confirmar";
+      const location = document.getElementById("location")?.value || "Por confirmar";
+      const colors = document.getElementById("colors")?.value || "Quiero ayuda eligiendo";
+      const addons = selectedAddons();
+      const addonText = addons.length ? addons.join(", ") : "Por definir";
+
+      const message =
+        `Hola HeyBaulun. Quiero cotizar una decoración.%0A%0A` +
+        `Tipo de evento: ${encodeURIComponent(eventType)}%0A` +
+        `Estilo deseado: ${encodeURIComponent(styleType)}%0A` +
+        `Tamaño aproximado: ${encodeURIComponent(sizeType)}%0A` +
+        `Elementos: ${encodeURIComponent(addonText)}%0A` +
+        `Fecha: ${encodeURIComponent(date)}%0A` +
+        `Ubicación: ${encodeURIComponent(location)}%0A` +
+        `Colores/tema: ${encodeURIComponent(colors)}%0A%0A` +
+        `Me gustaría recibir disponibilidad y cotización final.`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+    }
+
+    updateQuoteSummary();
+  </script>
+  <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
