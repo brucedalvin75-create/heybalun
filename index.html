@@ -444,56 +444,6 @@
       line-height:1.55;
     }
 
-
-    .real-gallery{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:18px;
-    }
-    .real-gallery img{
-      width:100%;
-      height:100%;
-      object-fit:cover;
-      border-radius:28px;
-      border:1px solid var(--line);
-      box-shadow:0 18px 40px rgba(159,123,63,.12);
-      transition:.25s ease;
-      min-height:320px;
-      background:#fff;
-    }
-    .real-gallery img:hover{
-      transform:translateY(-6px) scale(1.01);
-      box-shadow:0 24px 60px rgba(91,61,88,.18);
-    }
-
-    .instagram-grid{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:22px;
-      align-items:start;
-    }
-    .instagram-card{
-      background:white;
-      border:1px solid var(--line);
-      border-radius:30px;
-      padding:14px;
-      box-shadow:0 14px 34px rgba(159,123,63,.08);
-      overflow:hidden;
-    }
-    .instagram-card .instagram-media{
-      min-width:100% !important;
-      width:100% !important;
-      margin:0 !important;
-      border-radius:22px !important;
-    }
-    .instagram-fallback{
-      display:block;
-      margin-top:12px;
-      text-align:center;
-      font-weight:900;
-      color:var(--plum);
-    }
-
     .gallery{
       display:grid;
       grid-template-columns:repeat(4,1fr);
@@ -610,7 +560,7 @@
     @media(max-width:980px){
       .hero-grid,.event-box,.process-grid,.contact-box{grid-template-columns:1fr}
       .services,.packages,.testimonials{grid-template-columns:repeat(2,1fr)}
-      .gallery,.instagram-grid,.real-gallery{grid-template-columns:repeat(2,1fr)}
+      .gallery,.instagram-grid{grid-template-columns:repeat(2,1fr)}
       .nav-links{display:none}
       .visual{min-height:480px}
     }
@@ -619,7 +569,7 @@
       nav .btn{display:none}
       .hero{padding-top:55px}
       .hero-actions,.stats{grid-template-columns:1fr}
-      .services,.packages,.testimonials,.gallery,.instagram-grid,.real-gallery,.steps,.chips,.quote-options{grid-template-columns:1fr}
+      .services,.packages,.testimonials,.gallery,.instagram-grid,.steps,.chips,.quote-options{grid-template-columns:1fr}
       .photo.tall{min-height:230px}
       .event-box,.contact-info,form{padding:26px}
       section{padding:62px 0}
@@ -805,33 +755,31 @@
   <section id="galeria">
     <div class="container">
       <div class="section-head">
-        <div class="mini">Galería</div>
-        <h2>Decoraciones reales de HeyBaulun</h2>
-        <p>Algunas decoraciones y montajes realizados por la marca para cumpleaños y eventos personalizados.</p>
+        <div class="mini">Servicios destacados</div>
+        <h2>Decoraciones para momentos especiales</h2>
+        <p>Soluciones visuales para celebraciones personalizadas, con atención al estilo, los colores y los detalles de cada evento.</p>
       </div>
 
-      <div class="real-gallery">
-        <img src="decoracion_avion.jpeg" alt="Decoración temática de avión y carreras">
-        <img src="decoracion_safari.jpeg" alt="Decoración safari personalizada">
-        <img src="decoracion_avion2.jpeg" alt="Decoración con globos personalizada">
-      </div>
-
-      <div style="height:28px"></div>
-
-      <div class="instagram-grid">
-        <div class="instagram-card">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/C8qDXMxOlOs/" data-instgrm-version="14"></blockquote>
-          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+      <div class="services">
+        <div class="card">
+          <div class="icon">HB</div>
+          <h3>Arcos de globos</h3>
+          <p>Diseños orgánicos para entradas, mesas principales y áreas de fotos.</p>
         </div>
-
-        <div class="instagram-card">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DKLNPLvsFgl/" data-instgrm-version="14"></blockquote>
-          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+        <div class="card">
+          <div class="icon">EV</div>
+          <h3>Eventos temáticos</h3>
+          <p>Cumpleaños, baby showers, revelaciones, bautizos y celebraciones familiares.</p>
         </div>
-
-        <div class="instagram-card">
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DCcCl3MOOsM/" data-instgrm-version="14"></blockquote>
-          <a class="instagram-fallback" href="https://www.instagram.com/heybalun/" target="_blank">Ver Instagram</a>
+        <div class="card">
+          <div class="icon">DT</div>
+          <h3>Detalles personalizados</h3>
+          <p>Colores, nombres, edades, estilos y elementos adaptados a cada ocasión.</p>
+        </div>
+        <div class="card">
+          <div class="icon">CT</div>
+          <h3>Cotización virtual</h3>
+          <p>El cliente puede armar su solicitud y enviarla por WhatsApp en segundos.</p>
         </div>
       </div>
     </div>
@@ -1048,6 +996,5 @@
 
     updateQuoteSummary();
   </script>
-  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
